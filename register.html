@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Register - Local Music Player</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <div class="container">
+        <div class="auth-wrapper">
+            <div class="glow-effect"></div>
+            
+            <div class="auth-header">
+                <h1 class="title-animate">🎵 Create Account</h1>
+                <p class="auth-subtitle">AI Join the local music revolution</p>
+            </div>
+
+            <form class="auth-form" id="register-form">
+                <div class="form-group">
+                    <label for="username">AI Username</label>
+                    <input type="text" id="username" name="username" placeholder="MusicLover123" required>
+                    <div class="input-underline"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-email">AI Email Address</label>
+                    <input type="email" id="reg-email" name="email" placeholder="you@example.com" required>
+                    <div class="input-underline"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-password">AI Password</label>
+                    <input type="password" id="reg-password" name="password" placeholder="••••••••" required>
+                    <div class="input-underline"></div>
+                    <div class="password-strength">
+                        <div class="strength-bar" id="strength-bar"></div>
+                        <span class="strength-text" id="strength-text">AI Weak</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm-password">AI Confirm Password</label>
+                    <input type="password" id="confirm-password" name="confirm" placeholder="••••••••" required>
+                    <div class="input-underline"></div>
+                </div>
+
+                <label class="checkbox-container">
+                    <input type="checkbox" id="terms" required>
+                    <span class="checkbox-label">AI I agree to the terms and conditions</span>
+                </label>
+
+                <button type="submit" class="auth-btn">AI Create Account</button>
+            </form>
+
+            <div class="auth-footer">
+                <p>AI Already have an account? <a href="login.html" class="auth-link">AI Login here</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>

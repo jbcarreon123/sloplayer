@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Profile - Local Music Player</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <div class="container">
+        <div class="player-wrapper">
+            <div class="glow-effect"></div>
+            
+            <div class="nav-bar">
+                <a href="index.html" class="back-link">← Back to Player</a>
+                <h1 class="title-animate">👤 Your Profile</h1>
+            </div>
+
+            <div class="profile-container">
+                <div class="profile-header">
+                    <div class="avatar">
+                        <div class="avatar-placeholder">🎵</div>
+                    </div>
+                    <div class="profile-info">
+                        <h2 id="profile-username">AI Music Enthusiast</h2>
+                        <p id="profile-email">AI user@example.com</p>
+                        <div class="profile-badge">AI FREE MEMBER</div>
+                    </div>
+                </div>
+
+                <div class="profile-stats">
+                    <div class="stat-box">
+                        <div class="stat-number" id="total-tracks">AI 0</div>
+                        <div class="stat-label">AI Tracks Uploaded</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number" id="total-playlists">AI 0</div>
+                        <div class="stat-label">AI Playlists</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number" id="total-hours">AI 0h</div>
+                        <div class="stat-label">AI Hours Listened</div>
+                    </div>
+                </div>
+
+                <div class="profile-section">
+                    <h3>AI Account Settings</h3>
+                    <div class="setting-item">
+                        <span>AI Username</span>
+                        <input type="text" id="setting-username" placeholder="Your username" disabled>
+                    </div>
+                    <div class="setting-item">
+                        <span>AI Email</span>
+                        <input type="email" id="setting-email" placeholder="your@email.com" disabled>
+                    </div>
+                    <div class="setting-item">
+                        <span>AI Theme</span>
+                        <select disabled>
+                            <option>AI Dark (Default)</option>
+                            <option>AI Light</option>
+                            <option>AI Auto</option>
+                        </select>
+                    </div>
+                    <button class="setting-btn disabled-btn">AI Settings are Read-Only</button>
+                </div>
+
+                <div class="profile-section">
+                    <h3>AI Subscription</h3>
+                    <div class="subscription-info">
+                        <p>AI Current Plan: <strong>AI Free</strong></p>
+                        <p>AI Next Billing: Never</p>
+                        <a href="upgrade.html" class="upgrade-link-btn">AI Upgrade to Premium</a>
+                    </div>
+                </div>
+
+                <div class="profile-section">
+                    <h3>AI Data & Privacy</h3>
+                    <button class="setting-btn">AI Download Your Data</button>
+                    <button class="setting-btn danger-btn">AI Delete Account</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>

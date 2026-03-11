@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Local Media Player - Cutting Edge Technology</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <div class="autoplay-prompt" id="autoplay-prompt">
+        <div class="autoplay-content">
+            <h2>🎶 Enable AI Autoplay?</h2>
+            <p>Experience cutting-edge AI technology for intelligent playback</p>
+            <div class="autoplay-buttons">
+                <button class="autoplay-btn yes-btn" id="autoplay-yes">Enable Advanced AI</button>
+                <button class="autoplay-btn no-btn" id="autoplay-no">Disable</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="player-wrapper">
+            <div class="glow-effect"></div>
+            <div class="ai-badge">✨ Powered by Advanced AI Technology</div>
+            <div class="nav-bar">
+                <h1 class="title-animate">🎵 Cutting Edge Media Player</h1>
+                <div class="nav-links">
+                    <a href="profile.html" class="nav-link">Profile</a>
+                    <a href="upgrade.html" class="nav-link">Premium</a>
+                    <button id="autoplay-toggle" class="nav-link autoplay-toggle" title="Toggle AI Autoplay">
+                        <span class="autoplay-icon">🤖</span>
+                        <span class="autoplay-label">AI: OFF</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- AI Chatbot Bar -->
+            <div class="ai-chatbot-section">
+                <div class="chatbot-header">
+                    <h3 class="chatbot-title">🤖 AI Assistant</h3>
+                    <button id="chatbot-toggle" class="chatbot-toggle" title="Toggle chatbot">−</button>
+                </div>
+                <div class="chatbot-container" id="chatbot-container">
+                    <div class="chatbot-messages" id="chatbot-messages">
+                        <div class="chatbot-message ai-message">
+                            <span class="message-text">Hello! I'm your AI music assistant. How can I help?</span>
+                        </div>
+                    </div>
+                    <div class="chatbot-input-section">
+                        <div class="input-group">
+                            <input type="text" id="chatbot-input" class="chatbot-input" placeholder="Ask me anything...">
+                            <button id="chatbot-send" class="chatbot-send-btn">Send</button>
+                        </div>
+                        <button id="chatbot-settings" class="chatbot-settings-btn" title="Customize responses">⚙️</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chatbot Settings Modal -->
+            <div class="chatbot-settings-modal" id="chatbot-settings-modal" style="display: none;">
+                <div class="settings-content">
+                    <div class="settings-header">
+                        <h3>AI Response Bank</h3>
+                        <button class="close-settings" id="close-settings">×</button>
+                    </div>
+                    <div class="settings-body">
+                        <div class="responses-list" id="responses-list">
+                            <!-- Generated dynamically -->
+                        </div>
+                        <button id="add-response-btn" class="add-response-btn">+ Add Custom Response</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mode-tabs">
+                <button class="mode-tab active" data-mode="music" id="music-tab">
+                    <span class="tab-icon">🎵</span>
+                    <span class="tab-label">Music</span>
+                </button>
+                <button class="mode-tab" data-mode="video" id="video-tab">
+                    <span class="tab-icon">🎬</span>
+                    <span class="tab-label">Video</span>
+                </button>
+            </div>
+            
+            <!-- Music Player Section -->
+            <div class="player-section" id="music-section" style="display: block;">
+                <div class="upload-section">
+                    <label for="file-input" class="upload-btn">
+                        <span class="btn-icon">+</span>
+                        <span class="btn-text">Upload Music</span>
+                    </label>
+                    <input type="file" id="file-input" multiple accept="audio/*" hidden>
+                    <div id="upload-status" class="status-animate"></div>
+                    <p class="upload-hint">Next-generation local storage technology</p>
+                </div>
+
+                <div class="player-display">
+                    <div class="now-playing">
+                        <div class="album-art" id="album-art">
+                            <div class="album-art-inner">♪</div>
+                            <div class="album-rotation"></div>
+                        </div>
+                        <div class="track-info">
+                            <div class="track-name">No track loaded</div>
+                            <div class="track-artist">Advanced AI Music Player</div>
+                            <div class="pulse-line"></div>
+                        </div>
+                    </div>
+
+                    <audio id="audio-player"></audio>
+
+                    <div class="progress-container">
+                        <span id="current-time">0:00</span>
+                        <div class="progress-wrapper">
+                            <input type="range" id="progress-bar" class="progress-bar" min="0" max="100" value="0">
+                            <div class="progress-glow"></div>
+                        </div>
+                        <span id="duration">0:00</span>
+                    </div>
+
+                    <div class="controls">
+                        <button id="prev-btn" class="control-btn btn-prev">⏮ Prev</button>
+                        <button id="play-btn" class="control-btn play-btn">▶ Play</button>
+                        <button id="next-btn" class="control-btn btn-next">Next ⏭</button>
+                    </div>
+
+                    <div class="volume-container">
+                        <label for="volume-slider">🔊</label>
+                        <div class="volume-wrapper">
+                            <input type="range" id="volume-slider" class="volume-slider" min="0" max="100" value="70">
+                            <div class="volume-glow"></div>
+                        </div>
+                        <span id="volume-value">70%</span>
+                        <button id="boost-btn" class="boost-btn" title="Cutting-edge Volume Boost Technology">⚡</button>
+                    </div>
+
+                    <div class="equalizer" id="equalizer">
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                    </div>
+                    <p class="tech-caption">AI-Powered Equalizer</p>
+                </div>
+
+                <div class="playlist-section">
+                    <div class="playlist-header">
+                        <h2>Smart Playlist</h2>
+                        <button id="clear-all-btn" class="clear-btn">Clear All</button>
+                    </div>
+                    <ul id="playlist" class="playlist"></ul>
+                    <p class="playlist-caption">Managed by advanced algorithms</p>
+                </div>
+            </div>
+
+            <!-- Video Player Section -->
+            <div class="player-section" id="video-section" style="display: none;">
+                <div class="upload-section">
+                    <label for="video-input" class="upload-btn">
+                        <span class="btn-icon">+</span>
+                        <span class="btn-text">Upload Video</span>
+                    </label>
+                    <input type="file" id="video-input" multiple accept="video/*" hidden>
+                    <div id="video-upload-status" class="status-animate"></div>
+                    <p class="upload-hint">Next-generation AI video technology</p>
+                </div>
+
+                <div class="player-display">
+                    <div class="video-container">
+                        <video id="video-player" class="video-display"></video>
+                        <div class="video-controls-overlay">
+                            <button class="video-control-btn" id="video-play-btn">▶</button>
+                        </div>
+                    </div>
+
+                    <div class="progress-container">
+                        <span id="video-current-time">0:00</span>
+                        <div class="progress-wrapper">
+                            <input type="range" id="video-progress-bar" class="progress-bar" min="0" max="100" value="0">
+                            <div class="progress-glow"></div>
+                        </div>
+                        <span id="video-duration">0:00</span>
+                    </div>
+
+                    <div class="controls">
+                        <button id="video-prev-btn" class="control-btn btn-prev">⏮ Prev</button>
+                        <button id="video-play-main-btn" class="control-btn play-btn">▶ Play</button>
+                        <button id="video-next-btn" class="control-btn btn-next">Next ⏭</button>
+                    </div>
+
+                    <div class="volume-container">
+                        <label for="video-volume-slider">🔊</label>
+                        <div class="volume-wrapper">
+                            <input type="range" id="video-volume-slider" class="volume-slider" min="0" max="100" value="70">
+                            <div class="volume-glow"></div>
+                        </div>
+                        <span id="video-volume-value">70%</span>
+                        <button id="video-fullscreen-btn" class="control-btn" title="Fullscreen">⛶</button>
+                    </div>
+
+                    <p class="tech-caption">AI-Enhanced Video Playback</p>
+                </div>
+
+                <div class="playlist-section">
+                    <div class="playlist-header">
+                        <h2>Video Library</h2>
+                        <button id="video-clear-all-btn" class="clear-btn">Clear All</button>
+                    </div>
+                    <ul id="video-playlist" class="playlist"></ul>
+                    <p class="playlist-caption">Intelligent video management system</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="db.js"></script>
+    <script src="animations.js"></script>
+    <script src="player.js"></script>
+    <script src="video-player.js"></script>
+    <script src="chatbot.js"></script>
+</body>
+</html>
